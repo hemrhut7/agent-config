@@ -16,3 +16,5 @@ trigger: always_on
 4. In C or C++, only manually add reserved bytes for alignment when a struct is required for packet transmission and needs explicit packing/alignment semantics; otherwise, do not add unnecessary alignment.
 
 5. After code edits, do not automatically stage the changes into Git.
+
+6. **Icon prohibition**: When designing a UI or writing documentation, icons are strictly prohibited. Use text, labels, or other non-icon representations instead.
