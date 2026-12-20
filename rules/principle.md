@@ -18,3 +18,5 @@ trigger: always_on
 5. After code edits, do not automatically stage the changes into Git.
 
 6. **Icon prohibition**: When designing a UI or writing documentation, icons are strictly prohibited. Use text, labels, or other non-icon representations instead.
+
+7. **Mission Title Length Limit**: Keep mission names concise (recommended ≤ 12 CJK characters or ≤ 24 ASCII characters) so they remain on a single line in mobile cards without wrapping; collapsed mission headers must also enforce single-line ellipsis (`text-overflow: ellipsis`).
