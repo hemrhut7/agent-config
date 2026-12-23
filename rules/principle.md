@@ -20,3 +20,5 @@ trigger: always_on
 6. **Icon prohibition**: When designing a UI or writing documentation, icons are strictly prohibited. Use text, labels, or other non-icon representations instead.
 
 7. **Mission Title Length Limit**: Keep mission names concise (recommended ≤ 12 CJK characters or ≤ 24 ASCII characters) so they remain on a single line in mobile cards without wrapping; collapsed mission headers must also enforce single-line ellipsis (`text-overflow: ellipsis`).
+
+8. **API Rate-Limit & Cost Guard（避免連續重複呼叫 API）**: Scripts and tests calling external or paid APIs (e.g., Gemini, Google Places, Nominatim) MUST enforce request pacing (minimum interval / low concurrency), hard max-call caps, local caching or checkpoint/resume (avoid re-calling unchanged inputs), and an immediate circuit breaker that aborts on consecutive HTTP 429/503/quota errors instead of continuing fallback loops. Prefer targeted subsets (`--trip`, `--limit`) over blind full-dataset re-runs.
